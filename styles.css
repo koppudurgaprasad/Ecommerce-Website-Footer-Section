@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.copyright{
+    color: #5a7184;
+}
+.line-style{
+    background-color: #5a7184;
+}
+.types{
+    color: #5a7184;
+    font-size: 15px;
+}
+.title{
+    color: #5a7184;
+    font-weight: bold;
+    font-size: 18px;
+}
+.location{
+    color: #ffffff;
+    font-weight: 500;
+    padding-top: 8px;
+}
+.icon-color{
+    color: #5a7184;
+}
+.icons-bg-color{
+    background-color: #152c3e;
+    border-radius: 100px;
+    height: 45px;
+    width: 45px;
+    padding: 10px;
+    margin: 6px;
+}
+.Ecommerce-Website-Footer-Section{
+    background-color: #0d2436;
+}
